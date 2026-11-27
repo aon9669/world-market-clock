@@ -1,0 +1,8 @@
+node_modules
+dist
+fixtures/ref
+.agy-logs
+.DS_Store
+playwright-report
+test-results
+WORLD_MARKET_CLOCK_BUILD_PROMPT.md
